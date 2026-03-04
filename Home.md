@@ -14,7 +14,7 @@
 # 4- ****Logical Entity-Relationship Diagram:  ****  
 
 <img width="500" height="240" alt="image" src="https://github.com/user-attachments/assets/1efa9aa3-18ed-43ff-9fa2-05e9930c53fb" />
-<img width="500" height="240" alt="image" src="https://github.com/user-attachments/assets/1efa9aa3-18ed-43ff-9fa2-05e9930c53fb" />
+
 
 
 
