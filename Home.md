@@ -15,6 +15,12 @@
 
 <img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/1efa9aa3-18ed-43ff-9fa2-05e9930c53fb" />
 
+# 5- Sequence Diagram: 
+
+<img width="812" height="1063" alt="Untitled Diagram-End-User2 drawio" src="https://github.com/user-attachments/assets/8c2eebe4-e5b8-4891-bb0b-a3319814f718" />
+<img width="812" height="1063" alt="Untitled Diagram-Admin drawio" src="https://github.com/user-attachments/assets/72e4f331-bd4e-4b65-a35c-dd58c4b71936" />
+
+
 
 
 
