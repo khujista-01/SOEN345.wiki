@@ -19,6 +19,7 @@
 
 # 5 - Class Diagram : 
 
+![classDiagram_345](https://github.com/user-attachments/assets/cd4bbed1-9edf-415e-b521-66a7a31c4ef5)
 
 # 6 - Sequence Diagram: 
 
