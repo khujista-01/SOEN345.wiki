@@ -15,7 +15,8 @@
 
 # 4- Logical Entity-Relationship Diagram: 
 
-<img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/1efa9aa3-18ed-43ff-9fa2-05e9930c53fb" />
+<img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/08441b23-c968-4668-a9e2-0fad015f1016" />
+
 
 # 5 - Class Diagram : 
 
