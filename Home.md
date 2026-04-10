@@ -23,7 +23,7 @@ https://youtu.be/dsd2zOrliek
 
 # 5 - Class Diagram : 
 
-![classDiagram_345](https://github.com/user-attachments/assets/cd4bbed1-9edf-415e-b521-66a7a31c4ef5)
+<img width="808" height="718" alt="image" src="https://github.com/user-attachments/assets/e752ea98-f8a6-4130-bb0a-1cbffc451f0a" />
 
 # 6 - Sequence Diagram: 
 
