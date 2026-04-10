@@ -25,12 +25,14 @@ https://youtu.be/dsd2zOrliek
 
 <img width="808" height="718" alt="image" src="https://github.com/user-attachments/assets/e752ea98-f8a6-4130-bb0a-1cbffc451f0a" />
 
-# 6 - Sequence Diagram: 
+# 6 - Sequence Diagram Sprint 2: 
 
 <img width="812" height="1063" alt="Untitled Diagram-End-User2 drawio" src="https://github.com/user-attachments/assets/8c2eebe4-e5b8-4891-bb0b-a3319814f718" />
 <img width="812" height="1063" alt="Untitled Diagram-Admin drawio" src="https://github.com/user-attachments/assets/72e4f331-bd4e-4b65-a35c-dd58c4b71936" />
 
-
+# 6 - Sequence Diagram final delivery: 
+<img width="600" height="730" alt="Screenshot 2026-04-10 at 3 47 57 AM" src="https://github.com/user-attachments/assets/63b7f971-9506-4f7f-acc2-0308e89e1d0e" />
+<img width="507" height="628" alt="Screenshot 2026-04-10 at 3 48 19 AM" src="https://github.com/user-attachments/assets/0c793205-c556-405e-b97e-e0614d9e046d" />
 
 
 
